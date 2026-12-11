@@ -1,0 +1,23 @@
+{
+  "manifest_version": 3,
+  "name": "FlowOS Tab Optimizer",
+  "version": "1.0.0",
+  "description": "Zero-RAM Unified Tab Group Manager",
+  "permissions": [
+    "tabs",
+    "tabGroups",
+    "sidePanel",
+    "storage",
+    "alarms"
+  ],
+  "side_panel": {
+    "default_path": "src/sidepanel/index.html"
+  },
+  "action": {
+    "default_title": "Open FlowOS Tab Optimizer"
+  },
+  "background": {
+    "service_worker": "src/background/index.ts",
+    "type": "module"
+  }
+}
